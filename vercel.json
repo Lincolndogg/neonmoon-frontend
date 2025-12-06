@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    { "source": "/auth/:path*", "destination": "https://neonmoon-backend.onrender.com/auth/:path*" },
+    { "source": "/ai/:path*",   "destination": "https://neonmoon-backend.onrender.com/ai/:path*" },
+    { "source": "/health",      "destination": "https://neonmoon-backend.onrender.com/health" },
+    { "source": "/metrics",     "destination": "https://neonmoon-backend.onrender.com/metrics" }
+  ]
+}

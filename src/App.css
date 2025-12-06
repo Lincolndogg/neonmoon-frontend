@@ -1,0 +1,33 @@
+@import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap");
+
+html, body { margin:0; padding:0; font-family: "Orbitron", sans-serif; }
+.neonmoon-bg { min-height:100vh; display:flex; align-items:center; justify-content:center;
+  background: radial-gradient(1200px circle at 20% 20%, #1a2747, transparent 60%),
+              linear-gradient(135deg, #0a0f1e 0%, #1a0033 100%); }
+.neonmoon-container { background: rgba(0,0,0,0.7); padding: 2rem; border-radius:12px;
+  box-shadow: 0 0 20px #ff00cc; text-align:center; max-width:420px; width:100%; }
+.neonmoon-title { color:#fff; font-size:2rem; margin-bottom:1.2rem;
+  text-shadow: 0 0 15px #ff00cc, 0 0 30px #00ffff; }
+.neonmoon-input { width:100%; padding:0.75rem; margin:0.5rem 0; border:none; border-radius:8px; font-size:1rem; }
+.neonmoon-buttons { display:flex; gap:0.5rem; margin-top:1rem; }
+.neonmoon-btn { flex:1; padding:0.75rem; background:#ff00cc; color:#fff; border:none; border-radius:8px;
+  cursor:pointer; box-shadow: 0 0 10px #ff00cc; transition: background .2s, transform .15s; }
+.neonmoon-btn:hover { background:#ff66cc; transform: scale(1.03); }
+.neonmoon-msg { margin-top:1rem; color:#fff; }
+.neonmoon-token { margin-top:1rem; color:#00ffcc; word-break: break-word; }
+
+.neonmoon-chat { margin-top: 1rem; text-align: left; }
+.neonmoon-chat-log { background: rgba(255,255,255,0.05); border-radius: 8px; padding: 1rem; max-height: 240px; overflow-y: auto; }
+.msg-you { color: #ff99dd; margin-bottom: 0.5rem; }
+.msg-ai { color: #00ffcc; margin-bottom: 0.75rem; }
+.neonmoon-chat-input { display: flex; gap: 0.5rem; margin-top: 0.75rem; }
+.neonmoon-chat-input input { flex: 1; padding: 0.6rem; border-radius: 8px; border: none; }
+.neonmoon-chat-input button { padding: 0.6rem 0.9rem; border-radius: 8px; border: none; background: #00ffaa; color: #00161a; cursor: pointer; }
+.neonmoon-chat-input button:disabled { opacity: 0.7; cursor: default; }
+
+.assistant-fab { position: fixed; right: 16px; bottom: 16px; background:#ff00cc; color:#fff; border:none; border-radius:50%; width:48px; height:48px; box-shadow:0 0 12px #ff00cc; cursor:pointer; }
+.assistant-panel { position: fixed; right: 16px; bottom: 72px; width: 320px; background: rgba(0,0,0,0.85); border: 1px solid #333; border-radius: 12px; padding: 12px; box-shadow: 0 0 20px #00ffff; }
+.assistant-log { max-height: 200px; overflow-y:auto; margin-bottom: 8px; }
+.assistant-input { display:flex; gap:8px; }
+.assistant-input input { flex:1; padding:8px; border-radius:8px; border:none; }
+.assistant-input button { padding:8px 12px; border:none; border-radius:8px; background:#00ffaa; color:#00161a; cursor:pointer; }

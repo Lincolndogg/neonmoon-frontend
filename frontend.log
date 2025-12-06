@@ -1,0 +1,11 @@
+
+  VITE v7.2.6  ready in 345 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: http://10.0.2.15:5173/
+9:08:18 PM [vite] vite.config.js changed, restarting server...
+9:08:18 PM [vite] (client) page reload index.html
+9:08:18 PM [vite] server restarted.
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose

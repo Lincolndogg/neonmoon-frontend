@@ -1,0 +1,4 @@
+/auth/*  https://neonmoon-backend.onrender.com/:splat  200
+/ai/*    https://neonmoon-backend.onrender.com/:splat  200
+/health  https://neonmoon-backend.onrender.com/health  200
+/metrics https://neonmoon-backend.onrender.com/metrics 200
